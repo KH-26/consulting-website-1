@@ -1,14 +1,18 @@
 :root {
-  --navy: #1F2A3C;
-  --navy-soft: #C9CFDA;
-  --ground: #F4F2EF;
-  --band: #EAE6E0;
-  --card: #F9F8F6;
-  --ink: #2B2F36;
-  --muted: #4A4741;
-  --quiet: #6B665F;
-  --line: #D6D1C9;
-  --accent: #C28B3C;
+  color-scheme: dark;
+  --heading: #F1EEE9;
+  --on-accent: #11161F;
+  --panel: #243049;
+  --panel-text: #F1EEE9;
+  --panel-soft: #B9C1D1;
+  --ground: #11161F;
+  --band: #161D29;
+  --card: #1D2635;
+  --ink: #E6E3DE;
+  --muted: #B0B5BF;
+  --quiet: #8F96A3;
+  --line: #2B3548;
+  --accent: #C9953F;
   --serif: 'Newsreader', Georgia, serif;
   --sans: 'Public Sans', system-ui, sans-serif;
   --gutter: 32px;
@@ -27,10 +31,9 @@ body {
   line-height: 1.65;
 }
 
-a:focus-visible { outline: 2px solid var(--navy); outline-offset: 3px; }
-.testimonial a:focus-visible { outline-color: var(--ground); }
+a:focus-visible { outline: 2px solid var(--heading); outline-offset: 3px; }
 
-h1, h2, h3 { font-family: var(--serif); color: var(--navy); margin: 0; text-wrap: balance; }
+h1, h2, h3 { font-family: var(--serif); color: var(--heading); margin: 0; text-wrap: balance; }
 p { margin: 0; }
 
 .container { max-width: 1120px; margin: 0 auto; padding: 0 var(--gutter); }
@@ -48,8 +51,8 @@ p { margin: 0; }
   justify-content: space-between;
   align-items: center;
 }
-.wordmark { font-family: var(--serif); font-size: 22px; font-weight: 500; letter-spacing: 0.01em; color: var(--navy); }
-.header-link { font-size: 15px; font-weight: 500; color: var(--navy); text-decoration: none; padding: 12px 0; }
+.wordmark { font-family: var(--serif); font-size: 22px; font-weight: 500; letter-spacing: 0.01em; color: var(--heading); }
+.header-link { font-size: 15px; font-weight: 500; color: var(--heading); text-decoration: none; padding: 12px 0; }
 .header-link:hover { text-decoration: underline; text-underline-offset: 4px; }
 
 /* Hero */
@@ -77,14 +80,14 @@ p { margin: 0; }
   padding: 0 32px;
   margin-top: 8px;
   background: var(--accent);
-  color: var(--navy);
+  color: var(--on-accent);
   font-weight: 600;
   font-size: 16px;
   text-decoration: none;
   border-radius: 2px;
   transition: background-color .15s ease;
 }
-.button:hover { background: #CE9848; }
+.button:hover { background: #D7A24E; }
 
 /* Services */
 .services { background: var(--band); padding: 112px 0; }
@@ -98,11 +101,11 @@ p { margin: 0; }
 .card p { color: var(--muted); font-size: 16px; }
 
 /* Testimonial */
-.testimonial { background: var(--navy); color: var(--ground); padding: 112px var(--gutter); }
+.testimonial { background: var(--panel); color: var(--panel-text); padding: 112px var(--gutter); }
 .testimonial figure { max-width: 880px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px; }
 .testimonial blockquote { margin: 0; font-family: var(--serif); font-size: clamp(24px, 3vw, 32px); line-height: 1.35; text-wrap: balance; }
-.testimonial figcaption { display: flex; flex-direction: column; font-size: 15px; line-height: 1.5; color: var(--navy-soft); }
-.testimonial figcaption strong { color: var(--ground); font-weight: 600; }
+.testimonial figcaption { display: flex; flex-direction: column; font-size: 15px; line-height: 1.5; color: var(--panel-soft); }
+.testimonial figcaption strong { color: var(--panel-text); font-weight: 600; }
 
 /* Footer */
 .site-footer { padding: 96px 0 64px; }
@@ -114,7 +117,7 @@ p { margin: 0; }
 .contact-details { flex: 0 1 300px; display: flex; flex-direction: column; gap: 12px; font-size: 16px; }
 .label { font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--quiet); }
 .label-spaced { margin-top: 12px; }
-.email { color: var(--navy); font-size: 20px; text-decoration: underline; text-underline-offset: 4px; overflow-wrap: anywhere; }
+.email { color: var(--heading); font-size: 20px; text-decoration: underline; text-underline-offset: 4px; overflow-wrap: anywhere; }
 .legal { border-top: 1px solid var(--line); padding-top: 24px; display: flex; flex-wrap: wrap; gap: 8px 32px; justify-content: space-between; font-size: 14px; color: var(--quiet); }
 
 /* Responsive */
